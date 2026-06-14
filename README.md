@@ -62,7 +62,7 @@ The dashboard helps answer important business questions such as:
 
 ## 📷 Dashboard Preview
 
-![Sales Dashboard](Sales Dashboard.png)
+![Sales Dashboard](Sales_Dashboard.png)
 
 ---
 
